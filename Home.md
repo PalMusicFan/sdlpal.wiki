@@ -98,7 +98,7 @@ SDLPal项目还包含一些辅助工具，可以用来制作语言文件等等�
 下载SDLPal仓库scripts目录下的makemessage.py。这是一个**Python 2脚本，暂不兼容Python 3**。
 
 用法举例：
-'makemessage.py -c d:\pal\ message.txt gbk'
+`makemessage.py -c d:\pal\ message.txt gbk`
 
 参数说明：  
    + **“-c”**：表示在生成的语言文件中包含注释信息，可选项目。注释包含一些项目的说明，以及文字信息的原文，多以，虽然包含注释会让语言文件容量增长很多，但是还是推荐使用。  
